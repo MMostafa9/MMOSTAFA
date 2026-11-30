@@ -1021,8 +1021,8 @@
           <a href="#contact" class="btn btn-ghost">Let's Work Together</a>
         </div>
         <div class="hero-meta">
-          <div><span class="n num">10x</span><span class="l">Peak ROAS</span></div>
-          <div><span class="n num">EGP 15.5M+</span><span class="l">Best Month</span></div>
+          <div><span class="n num">15x</span><span class="l">Peak ROAS</span></div>
+          <div><span class="n num">EGP 24M</span><span class="l">Best Month</span></div>
           <div><span class="n num">10+</span><span class="l">Brands Scaled</span></div>
           <div><span class="n num">3</span><span class="l">Markets</span></div>
         </div>
@@ -1040,9 +1040,9 @@
   <section class="snapshot">
     <div class="wrap">
       <div class="stat-grid">
-        <div class="stat reveal"><div class="v num" data-count="15.5" data-prefix="EGP " data-suffix="M+">EGP 15.5M+</div><div class="l">Peak month sales, single campaign</div></div>
-        <div class="stat reveal"><div class="v num accent" data-count="10" data-suffix="x">10x</div><div class="l">Highest ROAS achieved</div></div>
-        <div class="stat reveal"><div class="v num" data-count="100" data-prefix="EGP " data-suffix="M+">EGP 100M+</div><div class="l">Revenue generated</div></div>
+        <div class="stat reveal"><div class="v num" data-count="24" data-prefix="EGP " data-suffix="M">EGP 24M</div><div class="l">Best revenue in a month</div></div>
+        <div class="stat reveal"><div class="v num accent" data-count="15" data-suffix="x">15x</div><div class="l">Highest ROAS achieved</div></div>
+        <div class="stat reveal"><div class="v num" data-count="150" data-prefix="EGP " data-suffix="M+">EGP 150M+</div><div class="l">Revenue generated</div></div>
         <div class="stat reveal"><div class="v num" data-count="70" data-suffix="K+">70K+</div><div class="l">Purchases driven</div></div>
         <div class="stat reveal"><div class="v num" data-count="20" data-prefix="EGP " data-suffix="M+">EGP 20M+</div><div class="l">Ad spend managed</div></div>
         <div class="stat reveal"><div class="v num" data-count="10" data-suffix="+">10+</div><div class="l">Brands across Egypt, KSA &amp; UAE</div></div>
@@ -1075,7 +1075,7 @@
               <g class="r-x"><text x="60" y="180" text-anchor="middle">DAILY RECORD</text><text x="200" y="180" text-anchor="middle">BLACK FRIDAY</text><text x="340" y="180" text-anchor="middle">DAILY SALES</text></g>
             </svg>
           </div>
-          <div class="panel p-rev"><div class="p-label">Revenue generated</div><div class="p-big num" id="pRev">EGP 100M+</div></div>
+          <div class="panel p-rev"><div class="p-label">Revenue generated</div><div class="p-big num" id="pRev">EGP 150M+</div></div>
           <div class="panel p-spend"><div class="p-label">Ad spend managed</div><div class="p-big num" id="pSpend">EGP 20M+</div></div>
           <div class="panel p-orders">
             <div class="p-label">Orders in a single day</div>
@@ -1814,7 +1814,7 @@
     var c=ease(seg(p,.3,.64));
     line.style.strokeDashoffset=(1-c).toFixed(4); area.style.opacity=1; area.style.clipPath='inset(0 '+((1-c)*100).toFixed(1)+'% 0 0)';
     rd[0].style.opacity=seg(c,0,.08); rd[1].style.opacity=seg(c,.42,.54); rd[2].style.opacity=seg(c,.9,1);
-    pRev.textContent='EGP '+num(100*ease(seg(p,.34,.7)))+'M+';
+    pRev.textContent='EGP '+num(150*ease(seg(p,.34,.7)))+'M+';
     pSpend.textContent='EGP '+num(20*ease(seg(p,.4,.74)))+'M+';
     var o=ease(seg(p,.5,.82));
     oF1.style.transform='scaleX('+o.toFixed(3)+')'; oF2.style.transform='scaleX('+o.toFixed(3)+')';
